@@ -34,9 +34,6 @@ Tizen, from an Android phone or a computer.
 1. Turn on Developer Mode on the TV and connect Apps2Samsung to it, as explained in the
    Apps2Samsung guide.
 2. Find **Air Player** in the **IPTV & Live TV** category of the Apps2Samsung catalog.
-   You can also add this repository as a source: on Android, open the **•••** menu, then
-   **Add a source**, and paste `https://github.com/digiplayer001/airplayer.net`; on a computer, use
-   **Settings › Installing › Your sources**.
 3. Select **Install on** followed by the name of your TV.
 
 Step by step guide: [air-player.net/help/samsung](https://air-player.net/help/samsung).
